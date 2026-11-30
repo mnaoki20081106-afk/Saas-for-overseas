@@ -9954,12 +9954,13 @@
     "boardName": "Email Marketing Tools",
     "imagePath": "assets/pins/pin_mv6i4622kj9097.png",
     "destinationUrl": "https://worked-for-us.com/articles/sample-flowdesk-vs-competitor-a-45xp/?utm_source=pinterest&utm_medium=social&utm_campaign=sample-flowdesk-vs-competitor-a-45xp",
-    "status": "scheduled",
+    "status": "failed",
     "scheduledAt": "2026-11-19T15:00:00.000Z",
     "publishedAt": null,
     "pinterestPinId": null,
     "parentPinId": null,
-    "generation": 0
+    "generation": 0,
+    "lastError": "アクセストークンの更新に失敗しました: {\"code\":28,\"message\":\"Refresh token is expired.\"}"
   },
   {
     "id": "pin_mv6i4622zxgx6t",
