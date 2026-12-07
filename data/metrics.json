@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:41:04.287Z",
+  "updatedAt": "2026-12-07T14:22:46.464Z",
   "pinMetrics": {
     "pin_mu58xcqzws8mra": {
       "impressions": 0,
@@ -908,6 +908,14 @@
     },
     {
       "date": "2026-11-30",
+      "impressions": 0,
+      "outboundClicks": 0,
+      "ctrPct": 0,
+      "monthlyRecurringUsd": 0,
+      "activeSubscriptions": 0
+    },
+    {
+      "date": "2026-12-07",
       "impressions": 0,
       "outboundClicks": 0,
       "ctrPct": 0,
