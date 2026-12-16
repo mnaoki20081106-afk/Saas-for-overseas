@@ -1,5 +1,20 @@
 [
   {
+    "at": "2026-12-16T13:49:42.853Z",
+    "command": "daily",
+    "ok": true,
+    "summary": "案件リサーチ: 新規 0 件 / 人間タスク: 未完了 9 件 / 記事: Sample Rankwise vs Competitor A: which one small teams actually keep（2891 words） / ピン: 10 枚を作成・予約 / Pinterest 投稿: 0 枚（残り 113 枚） / サイト: 114 ページ / 中継リンク 3 本 / 予約中 584 枚（2026-11-26 19:00 UTC 〜 2027-03-03 まで）",
+    "details": [
+      "案件リサーチ: 新規 0 件",
+      "人間タスク: 未完了 9 件",
+      "記事: Sample Rankwise vs Competitor A: which one small teams actually keep（2891 words）",
+      "ピン: 10 枚を作成・予約",
+      "Pinterest 投稿: 0 枚（残り 113 枚）",
+      "サイト: 114 ページ / 中継リンク 3 本",
+      "予約中 584 枚（2026-11-26 19:00 UTC 〜 2027-03-03 まで）"
+    ]
+  },
+  {
     "at": "2026-12-15T22:22:25.329Z",
     "command": "daily",
     "ok": true,
