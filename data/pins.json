@@ -11319,12 +11319,13 @@
     "boardName": "Email Marketing Tools",
     "imagePath": "assets/pins/pin_mvezapa78fd5en.png",
     "destinationUrl": "https://worked-for-us.com/articles/sample-flowdesk-vs-competitor-a-ap5s/?utm_source=pinterest&utm_medium=social&utm_campaign=sample-flowdesk-vs-competitor-a-ap5s",
-    "status": "scheduled",
+    "status": "failed",
     "scheduledAt": "2026-11-30T13:00:00.000Z",
     "publishedAt": null,
     "pinterestPinId": null,
     "parentPinId": null,
-    "generation": 0
+    "generation": 0,
+    "lastError": "アクセストークンの更新に失敗しました: {\"code\":28,\"message\":\"Refresh token is expired.\"}"
   },
   {
     "id": "pin_mvezapa7i5sh1t",
