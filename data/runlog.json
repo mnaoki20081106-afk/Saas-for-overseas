@@ -1,5 +1,20 @@
 [
   {
+    "at": "2027-01-02T09:45:06.273Z",
+    "command": "daily",
+    "ok": true,
+    "summary": "案件リサーチ: 新規 0 件 / 人間タスク: 未完了 9 件 / 記事: Sample Kanbanly vs Competitor A: which one small teams actually keep（2891 words） / ピン: 10 枚を作成・予約 / Pinterest 投稿: 0 枚（残り 141 枚） / サイト: 131 ページ / 中継リンク 3 本 / 予約中 681 枚（2026-12-08 21:00 UTC 〜 2027-04-01 まで）",
+    "details": [
+      "案件リサーチ: 新規 0 件",
+      "人間タスク: 未完了 9 件",
+      "記事: Sample Kanbanly vs Competitor A: which one small teams actually keep（2891 words）",
+      "ピン: 10 枚を作成・予約",
+      "Pinterest 投稿: 0 枚（残り 141 枚）",
+      "サイト: 131 ページ / 中継リンク 3 本",
+      "予約中 681 枚（2026-12-08 21:00 UTC 〜 2027-04-01 まで）"
+    ]
+  },
+  {
     "at": "2027-01-01T10:28:13.853Z",
     "command": "daily",
     "ok": true,
